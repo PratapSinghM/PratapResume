@@ -58,6 +58,11 @@
             font-size: 1.05em;
             font-weight: 600;
         }
+        /* Emphasize phone as well */
+        .contact-info span:nth-child(2) {
+            font-size: 1.05em;
+            font-weight: 600;
+        }
         
         .main-content {
             display: flex;
@@ -160,6 +165,13 @@
             font-size: 0.9em;
             line-height: 1.5;
         }
+
+        /* Compact note to indicate earlier history */
+        .earlier-experience {
+            margin-top: 6px;
+            font-size: 0.85em;
+            color: #555;
+        }
         
         @media print {
             body {
@@ -202,6 +214,7 @@
             .contact-info { font-size: 0.95em; }
             .contact-info span:first-child,
             .contact-info span:last-child { font-size: 1.15em; font-weight: 700; }
+            .contact-info span:nth-child(2) { font-size: 1.15em; font-weight: 700; }
             ul { margin-left: 16px; }
             li { margin-bottom: 3px; }
             .sidebar { width: 190px; }
@@ -213,6 +226,7 @@
             .skills-list,
             .education-item,
             .cert-item { font-size: 1em; }
+            .earlier-experience { font-size: 0.95em; }
         }
         
         @page {
@@ -270,7 +284,7 @@
                         <div class="degree">Bachelor of Science</div>
                         <div>Information Technology</div>
                         <div class="company">Khalsa College, Mumbai</div>
-                        <div class="date">2015</div>
+                        <div class="date">2014</div>
                     </div>
                 </div>
             </div>
@@ -340,6 +354,9 @@
                             <li>Designed health insurance modules using .NET 4.8 and .NET Core</li>
                             <li>Developed CMS in .NET Core MVC with 20+ modules including policy, claims, booking, and rewards</li>
                         </ul>
+                    </div>
+                    <div class="earlier-experience">
+                        <strong>Earlier Experience (2014–2017):</strong> Additional roles and projects not listed here to keep this resume to one page; details available on request.
                     </div>
                 </div>
             </div>
