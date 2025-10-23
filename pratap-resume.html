@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratap Singh Mehra - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Calibri', 'Arial', sans-serif;
+            line-height: 1.4;
+            color: #333;
+            background: #f5f5f5;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .container {
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 6px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .contact-info {
+            margin-top: 6px;
+            font-size: 0.85em;
+        }
+        
+        .contact-info span {
+            margin: 0 15px;
+        }
+        
+        .main-content {
+            display: flex;
+            padding: 20px 35px;
+            gap: 25px;
+            flex: 1;
+        }
+        
+        .sidebar {
+            width: 200px;
+            flex-shrink: 0;
+        }
+        
+        .content {
+            flex: 1;
+        }
+        
+        .section {
+            margin-bottom: 18px;
+        }
+        
+        .section-title {
+            font-size: 1.1em;
+            color: #1e3a8a;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #3b82f6;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        
+        .job {
+            margin-bottom: 15px;
+            page-break-inside: avoid;
+        }
+        
+        .job-header {
+            margin-bottom: 6px;
+        }
+        
+        .job-title {
+            font-size: 0.95em;
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+        
+        .company {
+            font-size: 0.85em;
+            color: #555;
+        }
+        
+        .date {
+            color: #666;
+            font-size: 0.8em;
+            font-style: italic;
+        }
+        
+        ul {
+            margin-left: 18px;
+            margin-top: 5px;
+            font-size: 0.85em;
+        }
+        
+        li {
+            margin-bottom: 4px;
+            line-height: 1.4;
+        }
+        
+        .skills-list {
+            list-style: none;
+            margin-left: 0;
+            font-size: 0.85em;
+        }
+        
+        .skills-list li {
+            padding: 3px 0;
+            padding-left: 12px;
+            position: relative;
+            break-inside: avoid;
+        }
+        
+        .skills-list li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #3b82f6;
+            font-weight: bold;
+        }
+        
+        .education-item, .cert-item {
+            margin-bottom: 8px;
+            font-size: 0.85em;
+        }
+        
+        .degree {
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+        
+        .summary-text {
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                width: 100%;
+                height: 100%;
+                page-break-after: avoid;
+            }
+            
+            .header {
+                padding: 25px 35px;
+            }
+            
+            .header h1 {
+                font-size: 2.2em;
+            }
+            
+            .main-content {
+                padding: 25px 35px;
+            }
+            
+            .section {
+                margin-bottom: 18px;
+            }
+            
+            .job {
+                margin-bottom: 15px;
+            }
+        }
+        
+        @page {
+            margin: 0.4in;
+            size: letter;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>PRATAP SINGH MEHRA</h1>
+            <div class="contact-info">
+                <span>prataponazure@gmail.com</span>
+                <span>+91 8879236730</span>
+                <span>Mumbai 400042</span>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="sidebar">
+                <div class="section">
+                    <h2 class="section-title">Skills</h2>
+                    <ul class="skills-list">
+                        <li>C# & .NET Core</li>
+                        <li>Web API & MVC</li>
+                        <li>Microservices</li>
+                        <li>Dapper & EF Core</li>
+                        <li>React & Node.js</li>
+                        <li>Azure Functions</li>
+                        <li>Service Bus</li>
+                        <li>Blob Storage</li>
+                        <li>App Insights</li>
+                        <li>Containerization</li>
+                        <li>Azure DevOps</li>
+                        <li>SQL & NoSQL</li>
+                        <li>GitHub</li>
+                        <li>Testing Tools</li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="cert-item">
+                        <strong>AZ-204:</strong> Developing solutions for Microsoft Azure (12/31/25)
+                    </div>
+                    <div class="cert-item">
+                        <strong>AZ-104:</strong> Azure Administrator Associate (12/31/25)
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h2 class="section-title">Education</h2>
+                    <div class="education-item">
+                        <div class="degree">Bachelor of Science</div>
+                        <div>Information Technology</div>
+                        <div class="company">Khalsa College, Mumbai</div>
+                        <div class="date">2015</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content">
+                <div class="section">
+                    <h2 class="section-title">Summary</h2>
+                    <p class="summary-text">Dynamic Technical Lead specializing in C# and .NET Core development, spearheading innovative solutions that enhance system performance through Azure integrations.</p>
+                </div>
+                
+                <div class="section">
+                    <h2 class="section-title">Experience</h2>
+                    
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Technical Lead | Peracto Infotech (Signature Aviation)</div>
+                            <div class="date">12/2023 - Current</div>
+                        </div>
+                        <ul>
+                            <li>Spearheaded backend design of DSF web application using C#, .NET Core, MVC, SQL, Azure</li>
+                            <li>Integrated Dynamics 365 with enterprise modules; implemented Azure Functions, Storage, and Service Bus</li>
+                            <li>Ensured high code quality through unit testing with NSubstitute and NUnit</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Senior Analyst | IBM (Shell) - Bangalore</div>
+                            <div class="date">04/2022 - 11/2023</div>
+                        </div>
+                        <ul>
+                            <li>Delivered 3D canal and ship management optimization solution using .NET Core, SQL, CPlex, Azure SaaS</li>
+                            <li>Migrated repositories from Azure Git to GitHub; automated data flow through Azure PaaS/SaaS</li>
+                            <li>Managed CI/CD pipelines using Azure DevOps</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Senior Consultant | BRT (Deloitte) - Hyderabad</div>
+                            <div class="date">09/2020 - 04/2022</div>
+                        </div>
+                        <ul>
+                            <li>Developed audit testing solution using .NET Core, MVC, SQL, Azure Functions, and Service Bus</li>
+                            <li>Gathered requirements, estimated efforts, and devised deployment strategies</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Senior Software Engineer | Datamatics (HDFC Bank) - Mumbai</div>
+                            <div class="date">08/2018 - 06/2020</div>
+                        </div>
+                        <ul>
+                            <li>Engineered OCR solution for policy processing using IBM Datacap, Tesseract, Amazon Textract</li>
+                            <li>Developed Sigma backend portal using .NET Core 3.1 Web API on CentOS containers</li>
+                            <li>Transitioned application to Windows-based containerization for improved efficiency</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Software Engineer | Neosoft Tect (Aditya Birla Health)</div>
+                            <div class="date">04/2017 - 08/2018</div>
+                        </div>
+                        <ul>
+                            <li>Designed health insurance modules using .NET 4.8 and .NET Core</li>
+                            <li>Developed CMS in .NET Core MVC with 20+ modules including policy, claims, booking, and rewards</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
