@@ -51,6 +51,13 @@
         .contact-info span {
             margin: 0 15px;
         }
+
+        /* Emphasize email and location */
+        .contact-info span:first-child,
+        .contact-info span:last-child {
+            font-size: 1.05em;
+            font-weight: 600;
+        }
         
         .main-content {
             display: flex;
@@ -193,6 +200,8 @@
             }
 
             .contact-info { font-size: 0.95em; }
+            .contact-info span:first-child,
+            .contact-info span:last-child { font-size: 1.15em; font-weight: 700; }
             ul { margin-left: 16px; }
             li { margin-bottom: 3px; }
             .sidebar { width: 190px; }
