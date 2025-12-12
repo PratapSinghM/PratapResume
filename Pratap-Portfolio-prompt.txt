@@ -1,0 +1,210 @@
+Pratap Mehra
+Technology Lead | Solution Architect | Problem Solver
+
+📍 Mumbai, India
+🧠 11+ years of industry experience
+⚙️ Backend-heavy | Cloud-first | Enterprise-grade systems
+🚀 From MVPs to mission-critical platforms
+
+Who I Am
+
+I’m a technology professional with 11+ years of hands-on experience designing, building, and scaling software systems for enterprise clients, especially in aviation, CRM, and cloud-native platforms.
+
+I don’t just write code.
+I solve business problems using technology.
+
+I have worked as:
+
+Senior Software Engineer
+
+Lead Developer
+
+Technical Owner for critical systems
+
+And I frequently bridge the gap between:
+👉 business
+👉 architecture
+👉 development teams
+
+What I Do Best
+🧩 Custom Software Development
+
+Enterprise web applications
+
+Backend-heavy systems
+
+API-first architectures
+
+Internal tools & dashboards
+
+☁️ Cloud & Azure Solutions
+
+Azure App Services, Functions, Container Apps
+
+Azure API Management
+
+Application Insights & Monitoring
+
+CI/CD pipelines (GitHub Actions, Azure DevOps)
+
+🔗 System Integration
+
+CRM (Dynamics 365)
+
+Third-party APIs
+
+Event-driven systems
+
+Secure authentication (Azure AD, Auth0)
+
+📊 Data & Performance
+
+SQL Server, PostgreSQL
+
+Stored procedures & performance tuning
+
+Pagination, filtering, caching strategies
+
+Redis & search optimizations
+
+Industries I’ve Worked With
+
+✈️ Aviation & Travel Tech
+🏢 Enterprise CRM Systems
+📊 Operations & Analytics Platforms
+📦 Inventory & Business Management
+🎉 Event & Small Business Tech (Web + Automation)
+
+Key Strengths (Why Clients Trust Me)
+
+✅ I understand business requirements, not just tickets
+✅ I design systems that scale and last
+✅ I can work independently or lead a team of developers
+✅ I communicate clearly with non-technical stakeholders
+✅ I fix complex issues others avoid
+
+This makes me ideal for:
+
+startups
+
+agencies
+
+enterprises
+
+long-term tech partnerships
+
+Sample Work & Project Types
+🔹 Enterprise CRM Integrations
+
+Designed and implemented APIs integrating CRM systems with multiple external services
+
+Ensured data consistency, security, and performance
+
+Worked with real-time data and complex business rules
+
+🔹 API Health & Monitoring Systems
+
+Built internal dashboards showing:
+
+API health
+
+response times
+
+failures
+
+usage trends
+
+Used Application Insights & custom logging
+
+🔹 Cloud-Native Backend Platforms
+
+Designed microservice-friendly architectures
+
+Deployed using containers and CI/CD pipelines
+
+Environment-based configuration (dev, QA, prod)
+
+🔹 Internal Business Tools
+
+Admin panels
+
+automation utilities
+
+reporting systems
+
+role-based access tools
+
+Tech Stack Snapshot
+
+Backend
+
+C#, .NET, ASP.NET Core
+
+REST APIs
+
+Background services
+
+Frontend (when needed)
+
+React
+
+HTML / CSS
+
+Material UI
+
+Cloud & DevOps
+
+Microsoft Azure
+
+CI/CD pipelines
+
+Docker & Containers
+
+Databases
+
+SQL Server
+
+PostgreSQL
+
+Redis
+
+Team Capability
+
+I can:
+
+work solo for smaller projects
+
+build and lead a small delivery team (backend + frontend + QA)
+
+coordinate with designers, promoters, and client-facing teams
+
+This is ideal for agencies that want:
+👉 reliable tech delivery
+👉 minimal hand-holding
+👉 clean, maintainable solutions
+
+What Kind of Clients We Can Attract
+
+Your relative can confidently pitch me for:
+
+Software agencies needing a strong tech lead
+
+Businesses wanting custom internal systems
+
+Startups building MVPs
+
+Enterprises needing integrations or performance fixes
+
+Long-term support & enhancement projects
+
+Availability Model
+
+✔️ Project-based
+✔️ Monthly retainers
+✔️ Long-term engagement
+✔️ Team-based delivery
+
+Closing Line (For Your Relative to Say)
+
+“We have a very strong technical lead with 11+ years of real enterprise experience.
+He doesn’t just code — he designs solutions and can build a full team if required.”
