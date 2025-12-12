@@ -192,6 +192,7 @@
             height: 190px;
             object-fit: cover;
             display: block;
+            cursor: zoom-in;
         }
         .project-body {
             padding: 14px;
@@ -216,6 +217,37 @@
         .btn.small {
             padding: 8px 12px;
             font-size: 13px;
+        }
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.75);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            padding: 16px;
+        }
+        .lightbox.open {
+            display: flex;
+        }
+        .lightbox img {
+            max-width: 96vw;
+            max-height: 92vh;
+            border-radius: 14px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid var(--line);
+            color: var(--text);
+            border-radius: 999px;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-weight: 700;
         }
         ul {
             list-style: none;
@@ -408,7 +440,7 @@
             <h2>Recent Work Highlights</h2>
             <div class="project-grid">
                 <div class="project-card">
-                    <img src="img/Potal-Images/hickory-dickory-events-page1.png" alt="Hickory Dickory Events home page">
+                    <img class="zoomable" src="img/Potal-Images/hickory-dickory-events-page1.png" alt="Hickory Dickory Events home page">
                     <div class="project-body">
                         <span class="badge">Event tech</span>
                         <h3>Hickory Dickory Events</h3>
@@ -422,7 +454,7 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <img src="img/Potal-Images/ObservatoryInsightScreenShort-1-blur.jpg" alt="API health dashboard with user emails blurred for privacy">
+                    <img class="zoomable" src="img/Potal-Images/ObservatoryInsightScreenShort-1-blur.jpg" alt="API health dashboard with user emails blurred for privacy">
                     <div class="project-body">
                         <span class="badge">Observability</span>
                         <h3>API Health & Insights</h3>
@@ -436,7 +468,7 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <img src="img/Potal-Images/InventoryManagementSystem.png" alt="Inventory management portal">
+                    <img class="zoomable" src="img/Potal-Images/InventoryManagementSystem.png" alt="Inventory management portal">
                     <div class="project-body">
                         <span class="badge">Ops tooling</span>
                         <h3>Inventory Management</h3>
@@ -581,5 +613,28 @@
             From MVPs to mission-critical platforms: I build, ship, and own outcomes.
         </div>
     </div>
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">Close</button>
+        <img id="lightboxImg" alt="Expanded view">
+    </div>
+    <script>
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+        document.querySelectorAll('.zoomable').forEach(img => {
+            img.addEventListener('click', () => {
+                lightboxImg.src = img.src;
+                lightbox.classList.add('open');
+            });
+        });
+        const closeBox = () => lightbox.classList.remove('open');
+        lightboxClose.addEventListener('click', closeBox);
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeBox();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeBox();
+        });
+    </script>
 </body>
 </html>
