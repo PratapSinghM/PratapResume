@@ -1,0 +1,585 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratap Mehra | Technology Lead & Solution Architect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0e172a;
+            --card: #101a30;
+            --muted: #9fb2cf;
+            --text: #e9f1ff;
+            --accent: #7cf0c6;
+            --accent-2: #4ab5ff;
+            --line: rgba(255, 255, 255, 0.08);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+            background: radial-gradient(120% 120% at 10% 20%, rgba(74, 181, 255, 0.18), transparent),
+                        radial-gradient(80% 80% at 80% 10%, rgba(124, 240, 198, 0.14), transparent),
+                        var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 32px 18px 48px;
+            min-height: 100vh;
+            letter-spacing: 0.01em;
+        }
+        .page {
+            max-width: 1120px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+        header {
+            background: linear-gradient(135deg, rgba(124, 240, 198, 0.08), rgba(74, 181, 255, 0.08));
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 26px 26px 18px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+        }
+        .top-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .identity {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .portrait {
+            width: 96px;
+            height: 96px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: 0 20px 36px rgba(0, 0, 0, 0.35);
+            background: linear-gradient(145deg, rgba(124, 240, 198, 0.12), rgba(74, 181, 255, 0.14));
+            flex-shrink: 0;
+        }
+        .portrait img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 50% 0%;
+            display: block;
+        }
+        .name-block h1 {
+            font-family: 'Space Grotesk', 'Manrope', sans-serif;
+            font-size: 30px;
+            letter-spacing: 0.5px;
+        }
+        .name-block p {
+            color: var(--muted);
+            margin-top: 4px;
+        }
+        .cta-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            border: 1px solid var(--accent);
+            color: var(--bg);
+            background: var(--accent);
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(124, 240, 198, 0.25);
+            transition: transform 120ms ease, box-shadow 120ms ease;
+        }
+        .btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 14px 36px rgba(124, 240, 198, 0.35);
+        }
+        .btn.secondary {
+            background: transparent;
+            color: var(--text);
+            border: 1px solid var(--line);
+            box-shadow: none;
+        }
+        .tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 16px;
+        }
+        .tag {
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.03);
+            padding: 7px 12px;
+            border-radius: 999px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+        .grid {
+            display: grid;
+            gap: 16px;
+        }
+        .grid.two {
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        .grid.three {
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        }
+        section {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
+        }
+        h2 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+        }
+        p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+        .card {
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 14px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .card h3 {
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+        .pill-row {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+        .pill {
+            padding: 6px 10px;
+            border-radius: 8px;
+            background: rgba(74, 181, 255, 0.12);
+            color: var(--text);
+            border: 1px solid var(--line);
+            font-size: 13px;
+        }
+        .project-grid {
+            display: grid;
+            gap: 14px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        .project-card {
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            overflow: hidden;
+            background: rgba(255, 255, 255, 0.02);
+            display: flex;
+            flex-direction: column;
+        }
+        .project-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            display: block;
+        }
+        .project-body {
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(124, 240, 198, 0.12);
+            color: var(--text);
+            border: 1px solid var(--line);
+            padding: 6px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            width: fit-content;
+        }
+        .btn.small {
+            padding: 8px 12px;
+            font-size: 13px;
+        }
+        ul {
+            list-style: none;
+            margin: 10px 0 0 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 16px;
+            margin-bottom: 6px;
+        }
+        ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+        .stat-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 10px;
+            margin-top: 12px;
+        }
+        .stat {
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.02);
+            font-weight: 700;
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .stat span {
+            color: var(--muted);
+            font-weight: 500;
+            font-size: 14px;
+        }
+        .chips {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+        .chip {
+            padding: 7px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 13px;
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 6px;
+        }
+        .anchor {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 700;
+        }
+        @media (max-width: 640px) {
+            header { padding: 22px 18px; }
+            .name-block h1 { font-size: 26px; }
+            body { padding: 22px 14px 34px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <div class="top-line">
+                <div class="identity">
+                    <div class="portrait">
+                        <img src="img/Pratap-Pic-1.jpeg" alt="Portrait of Pratap Mehra">
+                    </div>
+                    <div class="name-block">
+                        <h1>Pratap Mehra</h1>
+                        <p>Technology Lead | Solution Architect | Problem Solver</p>
+                    </div>
+                </div>
+                <div class="cta-group">
+                    <a class="btn" href="mailto:prataponazure@gmail.com">Book a call</a>
+                    <a class="btn secondary" href="pratap-resume.html" target="_blank" rel="noopener">View resume</a>
+                    <a class="btn secondary" href="https://www.linkedin.com/in/pratap-singh-mehra" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+            <div class="tags">
+                <span class="tag">11+ years building enterprise systems</span>
+                <span class="tag">Mumbai, India</span>
+                <span class="tag">Backend-heavy | Cloud-first | API-led</span>
+                <span class="tag">From MVPs to mission-critical platforms</span>
+            </div>
+            <div class="stat-row">
+                <div class="stat">Enterprise CRM | Aviation | Ops Platforms<span>Industry focus</span></div>
+                <div class="stat">Azure App Services | Functions | APIM<span>Cloud specialism</span></div>
+                <div class="stat">SQL | PostgreSQL | Redis<span>Data + performance</span></div>
+            </div>
+        </header>
+
+        <section>
+            <h2>What I Do Best</h2>
+            <div class="grid.two">
+                <div class="card">
+                    <h3>Custom Software & Platforms</h3>
+                    <ul>
+                        <li>Enterprise web apps and internal tools</li>
+                        <li>Backend-heavy, API-first architectures</li>
+                        <li>Role-based dashboards and automation</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Cloud & Azure Solutions</h3>
+                    <ul>
+                        <li>App Services, Functions, Container Apps</li>
+                        <li>API Management with observability</li>
+                        <li>CI/CD with GitHub Actions and Azure DevOps</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>System Integration</h3>
+                    <ul>
+                        <li>Dynamics 365 and third-party APIs</li>
+                        <li>Event-driven and resilient patterns</li>
+                        <li>Secure auth via Azure AD or Auth0</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Data & Performance</h3>
+                    <ul>
+                        <li>SQL Server, PostgreSQL, Redis</li>
+                        <li>Stored procs, pagination, caching, search</li>
+                        <li>Profiling and tuning for scale</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Sample Work & Engagements</h2>
+            <div class="grid.three">
+                <div class="card">
+                    <h3>Enterprise CRM Integrations</h3>
+                    <p>Designed APIs that keep CRM and external systems in sync with strict SLAs and security.</p>
+                    <div class="pill-row">
+                        <span class="pill">Azure APIM</span>
+                        <span class="pill">Dynamics 365</span>
+                        <span class="pill">Event-driven</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>API Health & Monitoring</h3>
+                    <p>Built internal dashboards for API health, response times, failures, and usage trends.</p>
+                    <div class="pill-row">
+                        <span class="pill">App Insights</span>
+                        <span class="pill">Custom logging</span>
+                        <span class="pill">Alerting</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Cloud-Native Backends</h3>
+                    <p>Microservice-friendly designs deployed with containers and disciplined CI/CD pipelines.</p>
+                    <div class="pill-row">
+                        <span class="pill">Containers</span>
+                        <span class="pill">GitHub Actions</span>
+                        <span class="pill">Azure DevOps</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Internal Business Tools</h3>
+                    <p>Admin panels, automation utilities, reporting, and role-based access tooling.</p>
+                    <div class="pill-row">
+                        <span class="pill">React</span>
+                        <span class="pill">.NET Core</span>
+                        <span class="pill">SQL/Redis</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Recent Work Highlights</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="img/Potal-Images/hickory-dickory-events-page1.png" alt="Hickory Dickory Events home page">
+                    <div class="project-body">
+                        <span class="badge">Event tech</span>
+                        <h3>Hickory Dickory Events</h3>
+                        <p>Responsive marketing and booking experience built to convert visitors and surface key offerings.</p>
+                        <div class="pill-row">
+                            <span class="pill">Responsive web</span>
+                            <span class="pill">High-performance</span>
+                            <span class="pill">Lead capture</span>
+                        </div>
+                        <a class="btn small secondary" href="https://hickory-dickory-events.com/#home" target="_blank" rel="noopener">Visit live site</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/Potal-Images/ObservatoryInsightScreenShort-1-blur.jpg" alt="API health dashboard with user emails blurred for privacy">
+                    <div class="project-body">
+                        <span class="badge">Observability</span>
+                        <h3>API Health & Insights</h3>
+                        <p>KQL-driven dashboards tracking performance, failures, usage, and unique users across services.</p>
+                        <div class="pill-row">
+                            <span class="pill">Azure App Insights</span>
+                            <span class="pill">KQL</span>
+                            <span class="pill">Telemetry</span>
+                        </div>
+                        <p style="color: var(--muted); font-size: 13px;">Emails blurred for privacy.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/Potal-Images/InventoryManagementSystem.png" alt="Inventory management portal">
+                    <div class="project-body">
+                        <span class="badge">Ops tooling</span>
+                        <h3>Inventory Management</h3>
+                        <p>Role-based portal with at-a-glance inventory status, search, and operational controls.</p>
+                        <div class="pill-row">
+                            <span class="pill">Portal UX</span>
+                            <span class="pill">Search & filters</span>
+                            <span class="pill">Role-based access</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Why Clients Trust Me</h2>
+            <div class="grid.two">
+                <div class="card">
+                    <h3>Business-first delivery</h3>
+                    <p>I translate goals into architectures, not just tickets. I protect timelines and outcomes.</p>
+                </div>
+                <div class="card">
+                    <h3>Hands-on leadership</h3>
+                    <p>Lead developers, work solo, or assemble a small squad across backend, frontend, and QA.</p>
+                </div>
+                <div class="card">
+                    <h3>Clear communication</h3>
+                    <p>Stakeholder-friendly updates, transparent risks, and crisp release notes.</p>
+                </div>
+                <div class="card">
+                    <h3>Fixer mindset</h3>
+                    <p>I take on complex problems others avoid: performance, reliability, integration edge cases.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Industries & Fit</h2>
+            <p>Ideal for startups, agencies, and enterprises needing integration-heavy, cloud-ready builds.</p>
+            <div class="chips">
+                <span class="chip">Aviation & Travel Tech</span>
+                <span class="chip">Enterprise CRM Systems</span>
+                <span class="chip">Operations & Analytics</span>
+                <span class="chip">Inventory & Business Management</span>
+                <span class="chip">Event & Small Business Tech</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tech Stack Snapshot</h2>
+            <div class="grid.three">
+                <div class="card">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>C#, .NET, ASP.NET Core</li>
+                        <li>REST APIs, background services</li>
+                        <li>Service Bus patterns</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>React, modern HTML/CSS</li>
+                        <li>Material UI when needed</li>
+                        <li>Dashboards and admin UX</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Cloud & DevOps</h3>
+                    <ul>
+                        <li>Azure Functions, Container Apps</li>
+                        <li>API Management, App Insights</li>
+                        <li>CI/CD with GitHub Actions, Azure DevOps</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Data</h3>
+                    <ul>
+                        <li>SQL Server, PostgreSQL</li>
+                        <li>Redis caching</li>
+                        <li>Performance tuning and search</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Engagement Models</h2>
+            <div class="grid.two">
+                <div class="card">
+                    <h3>Project-based</h3>
+                    <p>Clear scope, milestones, and a delivery plan that aligns with business outcomes.</p>
+                </div>
+                <div class="card">
+                    <h3>Monthly retainers</h3>
+                    <p>Ongoing enhancements, stability work, and roadmap execution.</p>
+                </div>
+                <div class="card">
+                    <h3>Long-term partnerships</h3>
+                    <p>Own and evolve mission-critical systems with accountable leadership.</p>
+                </div>
+                <div class="card">
+                    <h3>Team-based delivery</h3>
+                    <p>Backend, frontend, QA, and coordination with designers and promoters.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>How I Work</h2>
+            <div class="grid.two">
+                <div class="card">
+                    <h3>01. Discover</h3>
+                    <p>Clarify goals, constraints, and measures of success with stakeholders.</p>
+                </div>
+                <div class="card">
+                    <h3>02. Design</h3>
+                    <p>Architecture-first approach with security, scale, and observability baked in.</p>
+                </div>
+                <div class="card">
+                    <h3>03. Deliver</h3>
+                    <p>Incremental releases, CI/CD, and crisp communication to keep teams aligned.</p>
+                </div>
+                <div class="card">
+                    <h3>04. Evolve</h3>
+                    <p>Monitor, tune, and extend systems as business needs grow.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Let's Talk</h2>
+            <p>Looking for a reliable tech lead for your next build, integration, or performance fix? Let's set up time.</p>
+            <div class="chips">
+                <span class="chip">Email: <a class="anchor" href="mailto:prataponazure@gmail.com">prataponazure@gmail.com</a></span>
+                <span class="chip">Phone: <a class="anchor" href="tel:+918879236730">+91 8879236730</a></span>
+                <span class="chip">LinkedIn: <a class="anchor" href="https://www.linkedin.com/in/pratap-singh-mehra" target="_blank" rel="noopener">/in/pratap-singh-mehra</a></span>
+            </div>
+        </section>
+
+        <div class="footer">
+            From MVPs to mission-critical platforms: I build, ship, and own outcomes.
+        </div>
+    </div>
+</body>
+</html>
