@@ -13,164 +13,190 @@
         
         body {
             font-family: 'Calibri', 'Arial', sans-serif;
-            line-height: 1.4;
-            color: #333;
-            background: #f5f5f5;
-            padding: 0;
+            line-height: 1.42;
+            color: #172033;
+            background: #e8edf5;
+            padding: 24px;
             margin: 0;
         }
-        
+
         .container {
             width: 100%;
-            height: 100vh;
-            margin: 0;
+            max-width: 980px;
+            min-height: 100vh;
+            margin: 0 auto;
             background: white;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
             display: flex;
             flex-direction: column;
         }
-        
+
         .header {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            background: linear-gradient(135deg, #12306f 0%, #2f7df0 100%);
             color: white;
-            text-align: center;
-        }
-        
-        .header h1 {
-            font-size: 2em;
-            margin-bottom: 6px;
-            font-weight: 600;
-            letter-spacing: 1px;
-        }
-        
-        .contact-info {
-            margin-top: 6px;
-            font-size: 0.85em;
-        }
-        
-        .contact-info span {
-            margin: 0 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+            padding: 26px 34px;
         }
 
-        /* Emphasize email and location */
-        .contact-info span:first-child,
-        .contact-info span:last-child {
-            font-size: 1.05em;
-            font-weight: 600;
+        .header h1 {
+            font-size: 2.08em;
+            margin-bottom: 4px;
+            font-weight: 700;
+            letter-spacing: 1.1px;
         }
-        /* Emphasize phone as well */
-        .contact-info span:nth-child(2) {
-            font-size: 1.05em;
+
+        .role-line {
+            font-size: 0.95em;
             font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
         }
-        
-        .main-content {
+
+        .contact-info {
             display: flex;
-            padding: 20px 35px;
-            gap: 25px;
+            flex-direction: column;
+            gap: 4px;
+            text-align: right;
+            font-size: 0.92em;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 235px 1fr;
+            gap: 28px;
+            padding: 26px 34px 30px;
             flex: 1;
         }
-        
+
         .sidebar {
-            width: 200px;
-            flex-shrink: 0;
+            background: #f3f7ff;
+            border-left: 4px solid #2f7df0;
+            padding: 18px 16px;
         }
-        
+
         .content {
-            flex: 1;
+            min-width: 0;
         }
-        
+
         .section {
+            margin-bottom: 19px;
+        }
+
+        .sidebar .section {
             margin-bottom: 18px;
         }
-        
+
         .section-title {
-            font-size: 1.1em;
-            color: #1e3a8a;
-            margin-bottom: 10px;
+            font-size: 0.96em;
+            color: #12306f;
+            margin-bottom: 9px;
             padding-bottom: 5px;
-            border-bottom: 2px solid #3b82f6;
-            font-weight: 700;
+            border-bottom: 2px solid #2f7df0;
+            font-weight: 800;
             text-transform: uppercase;
+            letter-spacing: 0.4px;
         }
-        
+
         .job {
             margin-bottom: 15px;
+            padding-left: 13px;
+            border-left: 2px solid #d8e4f8;
         }
-        
+
         .job-header {
-            margin-bottom: 6px;
+            margin-bottom: 5px;
         }
-        
+
         .job-title {
-            font-size: 0.95em;
-            font-weight: 700;
-            color: #1e3a8a;
+            font-size: 1em;
+            font-weight: 800;
+            color: #12306f;
         }
-        
+
         .company {
-            font-size: 0.85em;
-            color: #555;
+            font-size: 0.88em;
+            color: #43516c;
         }
-        
+
         .date {
-            color: #666;
-            font-size: 0.8em;
+            color: #5b667a;
+            font-size: 0.83em;
             font-style: italic;
         }
-        
+
         ul {
-            margin-left: 18px;
+            margin-left: 16px;
             margin-top: 5px;
-            font-size: 0.85em;
+            font-size: 0.88em;
         }
-        
+
         li {
             margin-bottom: 4px;
-            line-height: 1.4;
+            line-height: 1.36;
         }
-        
+
         .skills-list {
             list-style: none;
             margin-left: 0;
-            font-size: 0.85em;
+            font-size: 0.88em;
         }
-        
+
         .skills-list li {
-            padding: 3px 0;
-            padding-left: 12px;
+            padding: 4px 0 4px 13px;
             position: relative;
             break-inside: avoid;
         }
-        
+
         .skills-list li:before {
-            content: "•";
+            content: "";
             position: absolute;
             left: 0;
-            color: #3b82f6;
-            font-weight: bold;
-        }
-        
-        .education-item, .cert-item {
-            margin-bottom: 8px;
-            font-size: 0.85em;
-        }
-        
-        .degree {
-            font-weight: 700;
-            color: #1e3a8a;
-        }
-        
-        .summary-text {
-            font-size: 0.9em;
-            line-height: 1.5;
+            top: 0.85em;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #2f7df0;
         }
 
-        /* Compact note to indicate earlier history */
+        .education-item, .cert-item {
+            margin-bottom: 10px;
+            font-size: 0.88em;
+        }
+
+        .degree {
+            font-weight: 800;
+            color: #12306f;
+        }
+
+        .summary-text {
+            font-size: 0.95em;
+            line-height: 1.45;
+        }
+
+        .strength-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+        }
+
+        .strength-grid span {
+            border: 1px solid #d8e4f8;
+            border-left: 3px solid #2f7df0;
+            padding: 7px 9px;
+            font-size: 0.86em;
+            font-weight: 700;
+            color: #26344f;
+            background: #f8fbff;
+        }
+
         .earlier-experience {
-            margin-top: 6px;
-            font-size: 0.85em;
-            color: #555;
+            margin-top: 8px;
+            font-size: 0.87em;
+            color: #43516c;
         }
         
         @media print {
@@ -178,59 +204,73 @@
                 background: white;
                 padding: 0;
                 margin: 0;
-                font-size: 15px;
+                font-size: 14px;
             }
             
             .container {
                 box-shadow: none;
                 width: 100%;
+                max-width: none;
                 height: auto;
-                min-height: 100vh;
+                min-height: 10.5in;
                 page-break-after: avoid;
             }
             
             .header {
-                padding: 22px 32px;
+                padding: 18px 30px;
             }
             
             .header h1 {
-                font-size: 2em;
+                font-size: 1.95em;
             }
+
+            .role-line { font-size: 0.92em; }
+            .contact-info { font-size: 0.84em; }
             
             .main-content {
-                padding: 22px 32px;
-                gap: 22px;
+                grid-template-columns: 225px 1fr;
+                padding: 20px 30px 24px;
+                gap: 24px;
             }
             
             .section {
-                margin-bottom: 13px; /* tighten slightly to offset larger text */
+                margin-bottom: 13px;
+            }
+
+            .sidebar { width: auto; padding: 15px 14px; }
+            .sidebar .section { margin-bottom: 13px; }
+
+            .section-title {
+                font-size: 0.94em;
+                margin-bottom: 7px;
+                padding-bottom: 4px;
             }
             
             .job {
-                margin-bottom: 12px;
+                margin-bottom: 10px;
+                padding-left: 12px;
                 page-break-inside: auto;
             }
 
-            .contact-info { font-size: 0.95em; }
-            .contact-info span:first-child,
-            .contact-info span:last-child { font-size: 1.15em; font-weight: 700; }
-            .contact-info span:nth-child(2) { font-size: 1.15em; font-weight: 700; }
-            ul { margin-left: 16px; }
-            li { margin-bottom: 3px; }
-            .sidebar { width: 190px; }
+            .job-header { margin-bottom: 4px; }
+            ul { margin-left: 15px; margin-top: 4px; font-size: 0.86em; }
+            li { margin-bottom: 2px; line-height: 1.31; }
 
-            /* Slight readability boosts on print */
-            .job-title { font-size: 1.05em; }
-            .company { font-size: 0.95em; }
-            .date { font-size: 0.9em; }
+            .job-title { font-size: 1em; }
+            .company { font-size: 0.86em; }
+            .date { font-size: 0.83em; }
+            .summary-text { font-size: 0.91em; line-height: 1.38; }
             .skills-list,
             .education-item,
-            .cert-item { font-size: 1em; }
-            .earlier-experience { font-size: 0.95em; }
+            .cert-item { font-size: 0.86em; line-height: 1.32; }
+            .skills-list li { padding-top: 3px; padding-bottom: 3px; }
+            .strength-grid { gap: 7px; }
+            .strength-grid span { padding: 5px 8px; font-size: 0.83em; }
+            .earlier-experience { font-size: 0.84em; line-height: 1.32; }
         }
         
         @page {
-            margin: 0.3in;
+            margin: 0.25in;
             size: letter;
         }
     </style>
@@ -238,7 +278,10 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>PRATAP SINGH MEHRA</h1>
+            <div>
+                <h1>PRATAP SINGH MEHRA</h1>
+                <div class="role-line">Full-Stack Technical Lead | .NET, React & Azure</div>
+            </div>
             <div class="contact-info">
                 <span>prataponazure@gmail.com</span>
                 <span>+91 8879236730</span>
@@ -251,21 +294,22 @@
                 <div class="section">
                     <h2 class="section-title">Skills</h2>
                     <ul class="skills-list">
-                        <li>C# & .NET Core</li>
+                        <li>C# & ASP.NET Core</li>
                         <li>Web API & MVC</li>
                         <li>React & Node.js</li>
-                        <li>Monolithic pnpm</li>
-                        <li>Microservices</li>
+                        <li>Microservices & APIs</li>
                         <li>Dapper & EF Core</li>
                         <li>Azure Functions</li>
-                        <li>Service Bus</li>
-                        <li>Blob Storage</li>
-                        <li>App Insights</li>
-                        <li>Containerization</li>
-                        <li>Azure DevOps</li>
-                        <li>SQL & NoSQL</li>
-                        <li>GitHub</li>
-                        <li>Testing Tools</li>
+                        <li>Service Bus & Storage</li>
+                        <li>APIM & App Insights</li>
+                        <li>Dynamics 365 Integration</li>
+                        <li>SQL, PostgreSQL & Cosmos DB</li>
+                        <li>Redis & Caching</li>
+                        <li>Containers & CI/CD</li>
+                        <li>Azure DevOps & GitHub</li>
+                        <li>GitHub Copilot</li>
+                        <li>OpenAI Codex</li>
+                        <li>NUnit & NSubstitute</li>
                     </ul>
                 </div>
                 
@@ -293,7 +337,7 @@
             <div class="content">
                 <div class="section">
                     <h2 class="section-title">Summary</h2>
-                    <p class="summary-text">Technical Lead specializing in C# and .NET Core development, spearheading innovative solutions that enhance system performance through Azure integrations.</p>
+                    <p class="summary-text">Full-stack Technical Lead with 11+ years building enterprise .NET/Azure platforms, React frontends, APIs, and CI/CD workflows. Strong in C#, ASP.NET Core, React, Azure Functions, Service Bus, SQL, GitHub Copilot, and OpenAI Codex.</p>
                 </div>
                 
                 <div class="section">
@@ -305,9 +349,9 @@
                             <div class="date">12/2023 - Current</div>
                         </div>
                         <ul>
-                            <li>Spearheaded backend design of DSF web application using C#, .NET Core, MVC, SQL, Azure, React</li>
+                            <li>Led DSF backend design with C#, ASP.NET Core, MVC, SQL, Azure, and React</li>
                             <li>Integrated Dynamics 365 with enterprise modules; implemented Azure Functions, Storage, and Service Bus</li>
-                            <li>Ensured high code quality through unit testing with NSubstitute and NUnit</li>
+                            <li>Used GitHub Copilot and OpenAI Codex for refactoring, debugging, docs, and NUnit/NSubstitute test workflows</li>
                         </ul>
                     </div>
                     
@@ -358,6 +402,16 @@
                     </div>
                     <div class="earlier-experience">
                         <strong>Earlier Experience (2014–2017):</strong> Full work history: <a href="https://www.linkedin.com/in/pratap-singh-mehra/details/experience/" target="_blank" rel="noopener">linkedin.com/in/pratap-singh-mehra</a>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">Core Strengths</h2>
+                    <div class="strength-grid">
+                        <span>Architecture ownership</span>
+                        <span>Full-stack React + API delivery</span>
+                        <span>AI-assisted docs, stubs and prompt flows</span>
+                        <span>Observability and CI/CD</span>
                     </div>
                 </div>
             </div>
